@@ -81,8 +81,8 @@ h6 {
 @font-face {
     font-family: "Gilroy";
     src: url("../fonts/Gilroy-Medium.eot");
-    src: local("Gilroy Medium"), local("Gilroy-Medium"), url("Gilroy-Medium.eot?#iefix") format("embedded-opentype"),
-        url("Gilroy-Medium.woff") format("woff"), url("Gilroy-Medium.ttf") format("truetype");
+    src: local("Gilroy Medium"), local("Gilroy-Medium"), url("../fonts/Gilroy-Medium.eot?#iefix") format("embedded-opentype"),
+        url("../fonts/Gilroy-Medium.woff") format("woff"), url("../fonts/Gilroy-Medium.ttf") format("truetype");
     font-weight: 500;
     font-style: normal;
 }
@@ -91,8 +91,8 @@ h6 {
     font-family: "Gilroy";
     src: url("../fonts/Gilroy-SemiBold.eot");
     src: local("Gilroy SemiBold"), local("Gilroy-SemiBold"),
-        url("Gilroy-SemiBold.eot?#iefix") format("embedded-opentype"), url("Gilroy-SemiBold.woff") format("woff"),
-        url("Gilroy-SemiBold.ttf") format("truetype");
+        url("../fonts/Gilroy-SemiBold.eot?#iefix") format("embedded-opentype"), url("../fonts/Gilroy-SemiBold.woff") format("woff"),
+        url("../fonts/Gilroy-SemiBold.ttf") format("truetype");
     font-weight: 600;
     font-style: normal;
 }
@@ -100,8 +100,8 @@ h6 {
 @font-face {
     font-family: "Gilroy";
     src: url("../fonts/Gilroy-Bold.eot");
-    src: local("Gilroy Bold"), local("Gilroy-Bold"), url("Gilroy-Bold.eot?#iefix") format("embedded-opentype"),
-        url("Gilroy-Bold.woff") format("woff"), url("Gilroy-Bold.ttf") format("truetype");
+    src: local("Gilroy Bold"), local("Gilroy-Bold"), url("../fonts/Gilroy-Bold.eot?#iefix") format("embedded-opentype"),
+        url("../fonts/Gilroy-Bold.woff") format("woff"), url("../fonts/Gilroy-Bold.ttf") format("truetype");
     font-weight: bold;
     font-style: normal;
 }
@@ -110,8 +110,8 @@ h6 {
     font-family: "Gilroy";
     src: url("../fonts/Gilroy-ExtraBold.eot");
     src: local("Gilroy ExtraBold"), local("Gilroy-ExtraBold"),
-        url("Gilroy-ExtraBold.eot?#iefix") format("embedded-opentype"), url("Gilroy-ExtraBold.woff") format("woff"),
-        url("Gilroy-ExtraBold.ttf") format("truetype");
+        url("../fonts/Gilroy-ExtraBold.eot?#iefix") format("embedded-opentype"), url("../fonts/Gilroy-ExtraBold.woff") format("woff"),
+        url("../fonts/Gilroy-ExtraBold.ttf") format("truetype");
     font-weight: 800;
     font-style: normal;
 }
@@ -552,6 +552,7 @@ h2 {
 }
 
 @import "media";
+@import "responsive";
 
 // &__button {
 //     margin-top: 26px;

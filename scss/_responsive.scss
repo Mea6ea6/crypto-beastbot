@@ -1,0 +1,53 @@
+// Responsive layout
+img { max-width: 100%; }
+body { overflow-x: hidden; }
+
+@media (max-width: 1100px) {
+  .works__video-width,
+  .show__picture,
+  .header__img { width: 100%; height: auto; }
+  .show__text,
+  .show__title { width: 100%; max-width: 610px; }
+  .pricing__items { width: 100%; max-width: 1078px; gap: 16px; }
+}
+
+@media (max-width: 860px) {
+  .pricing__items { flex-direction: column; align-items: center; }
+  .pricing__item { width: 100%; max-width: 360px; }
+  .header__items { flex-wrap: wrap; gap: 8px 16px; }
+  h1 { font-size: 40px; line-height: 1.15; }
+  h2 { font-size: 30px; }
+}
+
+@media (max-width: 560px) {
+  html { font-size: 16px; }
+  .container { padding: 0 16px; }
+  .benefits__center { flex-direction: column; gap: 24px; }
+  .benefits__line { display: none; }
+  .sub__content { flex-wrap: wrap; justify-content: center; gap: 16px; }
+  .header__inception { flex-wrap: wrap; gap: 12px; }
+  h1 { font-size: 30px; }
+  h2 { font-size: 24px; }
+}
+
+@media (max-width: 1100px) {
+  .sub__colleague { width: 100%; height: auto; padding: 24px 0; }
+  .sub__content { width: 100%; height: auto; gap: 12px; }
+  .sub__company { width: 30%; min-width: 0; }
+  .sub__img { max-width: 80%; height: auto; }
+  .now__bg { flex-wrap: wrap; justify-content: center; }
+  .now__text { padding: 48px 24px; }
+  .now__button { margin-right: 0; }
+}
+
+@media (max-width: 560px) {
+  .sub, .pricing, .now, .show, .footer { margin-top: 100px; }
+  .button-paddinglr, .now__button { padding-left: 40px; padding-right: 40px; }
+}
+
+@media (max-width: 560px) {
+  .head { flex-wrap: wrap; gap: 12px; }
+  .header__right { flex-wrap: wrap; gap: 12px; }
+  .head__button, .head__btn-stroke { padding: 12px 24px; }
+  .benefits__benefit { width: 100%; max-width: 350px; }
+}

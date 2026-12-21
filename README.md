@@ -30,11 +30,11 @@ BeastBot is a front-end layout practice project (Yandex Practicum course): a dar
 ## Features
 
 - Two language versions: English (`index.html`) and Russian (`index-ru.html`) with a header switch between them
-- Sections: hero, benefits, "How It Works", "Start earning today", supported platforms, three pricing tiers ($99 / $199 / $499 per month), final call-to-action
+- Sections: hero, benefits, "How It Works", "Meet the dashboard", supported platforms, three demo pricing tiers ($99 / $199 / $499 per month), "Get started now!" call-to-action
 - Scroll-triggered animations with [WOW.js](https://wowjs.uk/) and [animate.css](https://animate.style/)
 - Gradient headline text and a bot dashboard preview image
 - Styles written in SCSS (`scss/`) and compiled to `css/style.css`
-- Responsive layout with breakpoints at 1200 / 1199 / 991 / 767 / 575 / 405 px
+- Responsive layout (rules in `scss/_responsive.scss`, also appended to `css/style.css`); no horizontal scroll from 1440 px down to 320 px
 - BEM class naming
 
 ## Tech stack
@@ -53,7 +53,7 @@ crypto-beastbot/
 ├── fonts/          # project fonts
 ├── img/            # logos, icons, screenshots (SVG/PNG), xicon.svg favicon
 ├── js/             # wow.min.js
-├── scss/           # SCSS sources (style.scss, _media.scss)
+├── scss/           # SCSS sources (style.scss, _media.scss, _responsive.scss)
 ├── index.html      # English page
 └── index-ru.html   # Russian page
 ```
@@ -72,7 +72,9 @@ npx serve .
 
 ## Notes
 
-- The "How It Works" section contains a `<video>` element whose files (`videos/works.*`) are not in the repository, so only the poster image is shown.
+- The "How It Works" section shows a static preview image (no video).
+- Pricing tiers and the dashboard preview are placeholder demo content.
+- `css/style.css` is edited directly; `scss/` holds the sources, and `scss/_media.scss` is the legacy media-query partial, not used by the shipped CSS.
 - Educational layout mockup; not affiliated with the brand; names/logos belong to their owners.
 
 ## Related projects
